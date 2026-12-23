@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-title" content="Familienrahmen">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<title>Familienrahmen</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Familienrahmen</h1>
+<p id="intro" class="soft">Einen Moment …</p>
+<div id="app" hidden>
+  <section><h2>Für wen?</h2><div id="frames" class="frames"></div></section>
+  <section>
+    <label>Dein Name<input id="name" maxlength="40" autocomplete="given-name"></label>
+    <div class="pick"><span>Fotos auswählen</span><input id="files" type="file" accept="image/*" multiple aria-label="Fotos auswählen"></div>
+    <div id="chosen" class="grid" style="margin:14px 0"></div>
+    <label>Gruß dazu (freiwillig)<input id="caption" maxlength="140" placeholder="Grüße aus Italien"></label>
+    <button id="send" class="main" disabled>Fotos auswählen</button>
+    <p id="msg" class="msg" role="status"></p>
+  </section>
+  <section id="mineBox" hidden><h2>Von dir gesendet</h2><div id="mine" class="grid"></div></section>
+</div>
+</main>
+<script src="config.js"></script><script src="common.js"></script><script src="upload.js"></script>
+</body></html>
