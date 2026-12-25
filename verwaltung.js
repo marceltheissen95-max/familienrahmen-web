@@ -9,8 +9,7 @@
 
   function load() {
     return call("overview").then(function (o) {
-      var used = o.frames.reduce(function (s, f) { return s + f.bytes; }, 0);
-      $("intro").textContent = Math.round(used / 1e6) + " von " + Math.round(o.max_bytes / 1e6) + " MB belegt";
+      $("intro").textContent = Math.round(o.used_bytes / 1e6) + " von " + Math.round(o.max_bytes / 1e6) + " MB belegt";
       $("frames").replaceChildren.apply($("frames"), o.frames.map(function (f) { return card(f, o.links); }));
     }).catch(function (e) { $("intro").textContent = e.message; });
   }
